@@ -1,22 +1,22 @@
 import { getProducts } from "@/lib/shopify/client";
-import { Hero } from "@/components/home/Hero";
+import { ImmersiveHero } from "@/components/home/ImmersiveHero";
 import { MarqueeTicker } from "@/components/home/MarqueeTicker";
-import { StatementText } from "@/components/home/StatementText";
-import { HomeProductGrid } from "@/components/home/HomeProductGrid";
-import { EditorialBanner } from "@/components/home/EditorialBanner";
-import { TestimonialCarousel } from "@/components/home/TestimonialCarousel";
+import { BrandStoryTimeline } from "@/components/home/BrandStoryTimeline";
+import { EditorPicks } from "@/components/home/EditorPicks";
+import { BehindTheCraft } from "@/components/home/BehindTheCraft";
+import { PressReviews } from "@/components/home/PressReviews";
 
 export default async function HomePage() {
   const featuredProducts = await getProducts({ limit: 3 });
 
   return (
     <>
-      <Hero />
+      <ImmersiveHero />
       <MarqueeTicker />
-      <StatementText />
-      <HomeProductGrid products={featuredProducts} />
-      <EditorialBanner />
-      <TestimonialCarousel />
+      <BrandStoryTimeline />
+      <EditorPicks products={featuredProducts} />
+      <BehindTheCraft />
+      <PressReviews />
     </>
   );
 }

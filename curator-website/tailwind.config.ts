@@ -11,6 +11,11 @@ const config: Config = {
       colors: {
         cream: "#eae9e5",
         foreground: "#000000",
+        terracotta: {
+          DEFAULT: "#C45D3E",
+          light: "#D4785E",
+          dark: "#A34A2F",
+        },
       },
       fontFamily: {
         bricolage: ["var(--font-bricolage)", "serif"],
@@ -30,6 +35,11 @@ const config: Config = {
         },
         "fade-in": {
           "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        crossfade: {
+          "0%, 30%": { opacity: "1" },
+          "40%, 90%": { opacity: "0" },
           "100%": { opacity: "1" },
         },
       },
