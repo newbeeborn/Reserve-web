@@ -40,11 +40,11 @@ body {
   color: var(--background);
 }
 
-/* Marquee */
-@keyframes marquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+/* Scroll indicator line */
+@keyframes scroll-line {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
 }
-.animate-marquee {
-  animation: marquee 24s linear infinite;
+.animate-scroll-line {
+  animation: scroll-line 1.6s ease-in-out infinite;
 }
