@@ -3,8 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --background: #eae9e5;
+  --background: #ffffff;
   --foreground: #000000;
+  --accent: #16a34a;
   --font-bricolage: "Bricolage Grotesque", serif;
   --font-inter: "Inter", system-ui, sans-serif;
 }

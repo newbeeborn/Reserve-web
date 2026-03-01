@@ -11,6 +11,8 @@ const config: Config = {
       colors: {
         cream: "#eae9e5",
         foreground: "#000000",
+        accent: "#16a34a",
+        "accent-dark": "#15803d",
       },
       fontFamily: {
         bricolage: ["var(--font-bricolage)", "serif"],
